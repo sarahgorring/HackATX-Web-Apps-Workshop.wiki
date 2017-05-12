@@ -1,4 +1,3 @@
-# Getting Started
 ### Creating a new Repository
 * Click on the repositories tab on your profile
 * Click the green button that says "New" in the top right corner
