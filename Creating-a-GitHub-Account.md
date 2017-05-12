@@ -1,4 +1,3 @@
-# Creating a GitHub Account
 ### What is GitHub?
 * Git is an open-source version control system
 * GitHub is a web-based Git repository and Internet hosting service
