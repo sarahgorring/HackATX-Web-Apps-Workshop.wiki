@@ -3,7 +3,7 @@
 * Git is an open-source version control system
 * GitHub is a web-based Git repository and Internet hosting service
 * There are many, many reasons for using version control and they will become more evident the larger the project, and the more people you work with
-* All this being said, GitHub is not the only web-based Git repository, the one you use is mostly a matter of opinion and precedence
+* All this being said, GitHub is not the only web-based Git repository. The one you use is mostly a matter of opinion and precedence
 ### Why use GitHub?
 * GitHub allows you to make changes locally and test them before you commit them (we will get around to what this means later)
 * it also allows for collaboration, and the sharing of code (we won't touch on this during this intro, but I will link resources for you to learn further)
