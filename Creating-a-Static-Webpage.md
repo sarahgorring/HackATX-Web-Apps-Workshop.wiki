@@ -28,3 +28,15 @@
 * CSS is a language that describes the style of an HTML document and elements should be displayed
 * If we didn't use CSS, the best we could make websites look is [this](https://www.warnerbros.com/archive/spacejam/movie/jam.htm)
 ### Creating a Stylesheet
+* You can add styling directly to your HTML document, this is typically bad practice because it's jumbled looking, and you can't reuse it
+* To create a new stylesheet create a new file in your favorite text editor and save it as a .css file
+* To add styling to an element you use the name of the element, for example:
+
+       p {
+         color: #000;
+       }
+* To add styling to a class use .<class name>, ex:
+
+       .container {
+         background-color: blue;
+       }
