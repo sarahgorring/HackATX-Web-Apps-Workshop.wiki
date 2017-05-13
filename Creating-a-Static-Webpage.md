@@ -13,6 +13,18 @@
 * The \<p> element defines a paragraph
 * HTML's nested structure looks something like this ![](https://github.com/sarahgorring/HackATX-Web-Apps-Workshop/blob/master/images/Screen%20Shot%202017-05-13%20at%209.05.48%20AM.png)
 ### Attributes
+* All HTML elements can have attributes
+* Attributes provide additional information about an element
+* Attributes are always specified in the start tag
+* Attributes usually come in name/value pairs like: name="value"
+    
+    \<a href="https://www.w3schools.com">This is a link\</a>
+    
+    \<img src="w3schools.jpg" width="104" height="142">
 
 ## CSS
+### Why do we need CSS?
+* CSS stands for Cascading Style Sheet
+* CSS is a language that describes the style of an HTML document and elements should be displayed
+* If we didn't use CSS, the best we could make websites look is [this](https://www.warnerbros.com/archive/spacejam/movie/jam.htm)
 ### Creating a Stylesheet
