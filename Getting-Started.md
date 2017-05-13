@@ -21,3 +21,11 @@
 ### Committing 
 * By committing the changes we've made so far we are recording changes to our local repository
 * When using the GitHub desktop app, uncommitted changes will look like this ![](https://github.com/sarahgorring/HackATX-Web-Apps-Workshop/blob/master/images/Screen%20Shot%202017-05-13%20at%207.25.38%20AM.png)
+* Click on the files you would like to commit, and add a short, helpful commit message
+* If you go to your GitHub repo you will notice your file "index.html" is not there, to update your remote repository you will need to push
+### Pushing Your Code
+* When your local directory has changes that your remote directory does not, you will need to push
+* This can be done using the sync button in the upper right hand corner of the GitHub app
+* You will notice before you sync that the changes committed, but not already pushed are represented by circles, and commits that have already been push are represented by dots
+
+Even though we are using the GitHub app for this demo, I would highly recommend installing Git on your computer and getting comfortable using the commandline. 
