@@ -29,7 +29,11 @@
 * If we didn't use CSS, the best we could make websites look is [this](https://www.warnerbros.com/archive/spacejam/movie/jam.htm)
 ### Creating a Stylesheet
 * You can add styling directly to your HTML document, this is typically bad practice because it's jumbled looking, and you can't reuse it
-* To create a new stylesheet create a new file in your favorite text editor and save it as a .css file
+* To create a new stylesheet create a new file in your favorite text editor and save it as  <filename>.css file
+* To link this stylesheet to your HTML, add:
+
+      <link rel="stylesheet" href="<filename>.css">
+*
 * To add styling to an element you use the name of the element, for example:
 
        p {
@@ -40,3 +44,10 @@
        .container {
          background-color: blue;
        }
+
+* To add styling to and element id use #<id name>, ex:
+
+      #personal-picture {
+        max-height: 200px;
+      }
+
